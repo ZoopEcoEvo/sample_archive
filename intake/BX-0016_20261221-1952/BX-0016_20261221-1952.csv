@@ -1,0 +1,13 @@
+accession_id,box_id,cabinet,shelf,stack,box_front,position,position_empty,status,fluid_level,photo_files,entered_by,entered_date,notes
+ACC-2026-12,BX-0016,1,3,2,long_side,1,FALSE,in_storage,ok,BX-0016_20261221-1952_P01_top.jpg;BX-0016_20261221-1952_P01_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0016,1,3,2,long_side,2,FALSE,in_storage,ok,BX-0016_20261221-1952_P02_top.jpg;BX-0016_20261221-1952_P02_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0016,1,3,2,long_side,3,FALSE,in_storage,ok,BX-0016_20261221-1952_P03_top.jpg;BX-0016_20261221-1952_P03_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0016,1,3,2,long_side,4,FALSE,in_storage,ok,BX-0016_20261221-1952_P04_top.jpg;BX-0016_20261221-1952_P04_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0016,1,3,2,long_side,5,FALSE,in_storage,ok,BX-0016_20261221-1952_P05_top.jpg;BX-0016_20261221-1952_P05_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0016,1,3,2,long_side,6,FALSE,in_storage,ok,BX-0016_20261221-1952_P06_top.jpg;BX-0016_20261221-1952_P06_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0016,1,3,2,long_side,7,FALSE,in_storage,ok,BX-0016_20261221-1952_P07_top.jpg;BX-0016_20261221-1952_P07_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0016,1,3,2,long_side,8,FALSE,in_storage,ok,BX-0016_20261221-1952_P08_top.jpg;BX-0016_20261221-1952_P08_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0016,1,3,2,long_side,9,FALSE,in_storage,,BX-0016_20261221-1952_P09_top.jpg;BX-0016_20261221-1952_P09_side.jpg,MCS,2026-12-21,Chipped lid but seems like the seal is still good
+ACC-2026-12,BX-0016,1,3,2,long_side,10,TRUE,,,,MCS,2026-12-21,
+ACC-2026-12,BX-0016,1,3,2,long_side,11,TRUE,,,,MCS,2026-12-21,
+ACC-2026-12,BX-0016,1,3,2,long_side,12,TRUE,,,,MCS,2026-12-21,
