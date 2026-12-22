@@ -1,0 +1,13 @@
+accession_id,box_id,cabinet,shelf,stack,box_front,position,position_empty,status,fluid_level,photo_files,entered_by,entered_date,notes
+ACC-2026-12,BX-0022,1,4,2,long_side,1,FALSE,in_storage,low,BX-0022_20261221-2041_P01_top.jpg;BX-0022_20261221-2041_P01_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,2,FALSE,in_storage,low,BX-0022_20261221-2041_P02_top.jpg;BX-0022_20261221-2041_P02_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,3,FALSE,in_storage,low,BX-0022_20261221-2041_P03_top.jpg;BX-0022_20261221-2041_P03_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,4,FALSE,in_storage,low,BX-0022_20261221-2041_P04_top.jpg;BX-0022_20261221-2041_P04_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,5,FALSE,in_storage,ok,BX-0022_20261221-2041_P05_top.jpg;BX-0022_20261221-2041_P05_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,6,FALSE,in_storage,ok,BX-0022_20261221-2041_P06_top.jpg;BX-0022_20261221-2041_P06_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,7,FALSE,in_storage,low,BX-0022_20261221-2041_P07_top.jpg;BX-0022_20261221-2041_P07_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,8,FALSE,in_storage,low,BX-0022_20261221-2041_P08_top.jpg;BX-0022_20261221-2041_P08_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,9,FALSE,in_storage,low,BX-0022_20261221-2041_P09_top.jpg;BX-0022_20261221-2041_P09_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,10,FALSE,in_storage,low,BX-0022_20261221-2041_P10_top.jpg;BX-0022_20261221-2041_P10_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,11,FALSE,in_storage,low,BX-0022_20261221-2041_P11_top.jpg;BX-0022_20261221-2041_P11_side.jpg,MCS,2026-12-21,
+ACC-2026-12,BX-0022,1,4,2,long_side,12,FALSE,in_storage,low,BX-0022_20261221-2041_P12_top.jpg;BX-0022_20261221-2041_P12_side.jpg,MCS,2026-12-21,
