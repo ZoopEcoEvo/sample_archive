@@ -21,7 +21,7 @@ BX-0010,3,"0.25 m MOCNESS; station digit overwritten (5 or 7?) and day digit ove
 BX-0010,4,"0.25 m MOCNESS; station digit overwritten (3 or 4?); Date: day digit overwritten; 8 Aug 2016 used; Project not one of the five listed (cruise suffix / station NA); Project/Cruise reads ""CAST 02/03"" (a MOCNESS cast); WBTS assumed from the WB station; Replicate taken from the number printed after ""4% Formalin"" (meaning not confirmed); net_id is the MOCNESS net number"
 BX-0010,5,"0.25 m MOCNESS; station digit overwritten; Project/Cruise reads ""CAST 02/03"" (a MOCNESS cast); WBTS assumed from the WB station; Replicate taken from the number printed after ""4% Formalin"" (meaning not confirmed); net_id is the MOCNESS net number"
 BX-0010,6,"0.25 m MOCNESS; station reads WB-4; Project/Cruise reads ""CAST 02/03"" (a MOCNESS cast); WBTS assumed from the WB station; Replicate taken from the number printed after ""4% Formalin"" (meaning not confirmed); net_id is the MOCNESS net number"
-BX-0012,3,"Date reads 2·29·07 (and cruise code 022907), but 2007 had no 29 February: the date needs checking against cruise records"
+BX-0012,3,"Date reads 2·29·07 (and cruise code 022907), but 2007 had no 29 February: the date needs checking against cruise records. The same HF cruise at WB-2 (BX-0025 positions 8-9) has ""3/01"" written on its lid as a correction, and its inner label also says 2/29/07: this is probably 1 March 2007"
 BX-0012,10,"Label misprinted (""dual-dual-ring net 200 / µm 4% Formalin""). Same date, station and cast 2 as BX-0013 position 1 (ring net): check whether these are two different jars of the same cast; Marks on lid: misprinted label"
 BX-0014,4,"Written on lid: ""Spilled some - RJ"" and ""22 8 Cfin removed"" (count unclear: 22 or 228); Marks on lid: red check"
 BX-0014,5,Split left blank; Marks on lid: red check
@@ -57,6 +57,7 @@ BX-0022,1,Cruise code ends IH; project unknown; Project not one of the five list
 BX-0022,2,Cruise code ends IH; project unknown; Project not one of the five listed (cruise suffix / station T2-7)
 BX-0022,3,Cruise code ends IH; project unknown; Project not one of the five listed (cruise suffix / station T2-8)
 BX-0022,4,Cruise code ends IH; project unknown; Project not one of the five listed (cruise suffix / station T2-8)
+BX-0022,6,Cruise ID: end of the code cut off in the photo; completed from the date and position 5
 BX-0023,1,Cruise code ends NT and station NT-3: project unknown (not one of the five listed); Project not one of the five listed (cruise suffix / station NT-3); Marks on lid: red check
 BX-0023,2,Split left blank; project unknown (NT); Project not one of the five listed (cruise suffix / station NT-3); Marks on lid: red check
 BX-0023,3,Split left blank; project unknown (NT); Project not one of the five listed (cruise suffix / station NT-4); Marks on lid: red check
@@ -69,3 +70,65 @@ BX-0023,9,Split left blank
 BX-0024,2,Year digits overwritten; Date: year overwritten; 2006 from the cruise code; Marks on lid: red check
 BX-0024,10,"-SALPS- written on the Split line. Intake note: Salps. Same cruise, station and cast as BX-0018 position 10 (split 1/2): possibly salps picked out of that sample"
 BX-0024,11,"-SALPS- written on the Split line. Intake note: Salps. Same cruise, station and cast as BX-0023 position 9: possibly salps picked out of that sample"
+BX-0025,8,"Day overwritten on the label and in the cruise code; position 9 (cast 2) has ""3/01"" written above the date, so 1 March 2007 used. BX-0012 position 3 (GC022907 HF, dated 29 Feb 2007, a date that did not exist) is probably the same cruise; Date: day overwritten; 1 March 2007 from the correction on position 9; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten"
+BX-0025,9,"Date corrected on the label: ""3/01"" written above the overwritten date; 1 March 2007 used; Marks on lid: red check; Inner label differs from the lid (see inner label text); Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten"
+BX-0026,8,Split left blank; Marks on lid: red check
+BX-0027,4,Split left blank; Marks on lid: red check; Inner label could not be fully compared with the lid (see inner label text)
+BX-0027,6,A digit before the 4 is struck out
+BX-0028,3,Split left blank
+BX-0029,3,Split left blank
+BX-0029,4,Split left blank; Split blank on the lid; 1/2 taken from the inner label
+BX-0029,5,"Bongo label reused: ""65 cm Bongo"" struck out and ""RING"" written; ""Net:"" struck out and ""CAST"" written; printed 333 µm with ""200"" written in red beside it, so 200 µm used; Marks on lid: red ""200"" with check; split written in red"
+BX-0029,7,Split left blank
+BX-0030,4,Split left blank; Marks on lid: red check
+BX-0030,5,Split left blank; Marks on lid: red check; Split blank on the lid; 1/2 taken from the inner label
+BX-0030,6,Split left blank; Split blank on the lid; 1/2 taken from the inner label
+BX-0030,7,Split left blank; Marks on lid: red check
+BX-0030,8,"-SALPS- written on the Split line. Same cruise, station and cast as BX-0029 position 5: possibly salps picked out of that sample"
+BX-0031,3,Black lid; split left blank; Marks on lid: red check
+BX-0031,5,Black lid; split left blank
+BX-0031,6,"0.25 m MOCNESS; net 0; Project/Cruise reads ""CAST 02/03"" (a MOCNESS cast); WBTS assumed from the WB station; Replicate taken from the number printed after ""4% Formalin"" (meaning not confirmed); net_id is the MOCNESS net number"
+BX-0031,7,"0.25 m MOCNESS; net 1; Project/Cruise reads ""CAST 02/03"" (a MOCNESS cast); WBTS assumed from the WB station; Replicate taken from the number printed after ""4% Formalin"" (meaning not confirmed); net_id is the MOCNESS net number; Marks on lid: red check"
+BX-0031,8,"0.25 m MOCNESS; net 2; Project/Cruise reads ""CAST 02/03"" (a MOCNESS cast); WBTS assumed from the WB station; Replicate taken from the number printed after ""4% Formalin"" (meaning not confirmed); net_id is the MOCNESS net number; Marks on lid: red check"
+BX-0031,9,"0.25 m MOCNESS; net 3; Project/Cruise reads ""CAST 02/03"" (a MOCNESS cast); WBTS assumed from the WB station; Replicate taken from the number printed after ""4% Formalin"" (meaning not confirmed); net_id is the MOCNESS net number; Marks on lid: red check"
+BX-0031,10,"0.25 m MOCNESS; net 4; Project/Cruise reads ""CAST 02/03"" (a MOCNESS cast); WBTS assumed from the WB station; Replicate taken from the number printed after ""4% Formalin"" (meaning not confirmed); net_id is the MOCNESS net number; Marks on lid: red check"
+BX-0031,11,"0.25 m MOCNESS; net 5; Project/Cruise reads ""CAST 02/03"" (a MOCNESS cast); WBTS assumed from the WB station; Replicate taken from the number printed after ""4% Formalin"" (meaning not confirmed); net_id is the MOCNESS net number; Marks on lid: red check"
+BX-0031,12,"0.25 m MOCNESS; net 6; Project/Cruise reads ""CAST 02/03"" (a MOCNESS cast); WBTS assumed from the WB station; Replicate taken from the number printed after ""4% Formalin"" (meaning not confirmed); net_id is the MOCNESS net number; Marks on lid: red check"
+BX-0032,1,"Label misprinted (""dual-dual-ring net 200 / µm 4% Formalin""); Marks on lid: red check; misprinted label"
+BX-0032,7,"Black lid; label misprinted (""dual-dual-ring net 200 / µm 4% Formalin""); Marks on lid: red check; misprinted label"
+BX-0033,1,"Only a green tape label: ""GC102904WB / WB3·A"". Date taken from the cruise code (29 Oct 2004); ""A"" read as the net or replicate. No net, mesh, split or preservative on the lid"
+BX-0033,2,"Only a scrap of paper on the lid: ""12/6/04 / WB3 B"". ""B"" read as the net or replicate. No cruise, net, mesh, split or preservative"
+BX-0033,6,"65 cm bongo; older label with Cast and Net lines; ""500"" written in blue beside the printed 333 µm and possibly struck out: check the mesh; Preservative not printed on this older label"
+BX-0034,9,Cruise ID: end of the code cut off in the photo; completed from the date and positions 6-8; Marks on lid: red check
+BX-0035,1,"Earlier station text struck out, T1-6 written. Cruise code ends IH; project unknown; Project not one of the five listed (cruise suffix / station T1-6)"
+BX-0035,2,Cruise code ends IH; project unknown; Project not one of the five listed (cruise suffix / station T1-6)
+BX-0036,1,Black lid. Cruise code starts P11 (vessel unknown)
+BX-0036,2,Black lid; label printed out of line. Cruise code starts P11 (vessel unknown)
+BX-0036,3,Black lid; label printed out of line. Cruise code starts P11 (vessel unknown); Marks on lid: red check
+BX-0036,4,"Only a tape label: ""P11041708 GSB / 4/17/08 cast 2 / split! 1/2"". No net, mesh or preservative on the lid"
+BX-0036,5,"Only a tape label: ""P11041708 GSB / 4/17/08 cast 1 / split! 1/2"". No net, mesh or preservative on the lid; Marks on lid: red dot"
+BX-0037,1,Cruise code starts P11 (or PII); vessel unknown
+BX-0039,1,"Project/Cruise written ""PII / BB"" (meaning unknown)"
+BX-0039,2,"Project/Cruise written ""PII / BB"" (meaning unknown); Marks on lid: red check"
+BX-0039,7,Split left blank; corner of label torn; Marks on lid: red check; Split blank on the lid; 1/2 taken from the inner label
+BX-0039,9,Jar spilled written on the label with an X; split left blank. Intake note: note on lid says spilled
+BX-0040,1,Blue ink; split left blank; Marks on lid: red check
+BX-0041,9,Black lid; split left blank
+BX-0041,10,Black lid; split left blank; Marks on lid: red check
+BX-0042,2,"Only a tape label: ""P11040908 GA / 4/9/08 cast 2 / Split: 1/2"". No net, mesh or preservative on the lid. Black lid; Marks on lid: red check"
+BX-0042,3,"Only a tape label: ""P11041708 GA / 4/17/08 cast 1 / Split: 1/2"". No net, mesh or preservative on the lid. Black lid; Marks on lid: red check"
+BX-0042,11,Black lid; blue ink; cruise code partly overwritten; Marks on lid: red check
+BX-0043,1,Black lid; blue ink; cruise code heavily overwritten (reads roughly P..091007G); Marks on lid: red check; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0043,2,Black lid; blue ink; cruise code heavily overwritten; Marks on lid: blue mark; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0043,3,Black lid; blue ink; cruise code heavily overwritten; Marks on lid: blue mark; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0043,4,Black lid; blue ink; cruise code heavily overwritten; Marks on lid: red check; blue mark; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0044,11,"Clear lid; blue ink; cruise code overwritten (ends ""BAY""?); split left blank"
+BX-0044,12,"Blue ink; cruise code overwritten (ends ""BAY""?)"
+BX-0046,1,"Blue ink; cruise code overwritten (ends ""BAY""?); split left blank"
+BX-0046,2,"Blue ink; cruise code overwritten (ends ""BAY""?); split left blank; Marks on lid: red check"
+BX-0046,3,"Blue ink; cruise code overwritten (ends ""BAY""?)"
+BX-0046,4,"Blue ink; cruise code overwritten (ends ""BAY""?); Marks on lid: red check"
+BX-0046,9,"Black lid; blue ink; cruise code overwritten (ends ""BAY""?); Marks on lid: red check"
+BX-0046,10,"Black lid; blue ink; cruise code overwritten (ends ""BAY""?)"
+BX-0046,11,Black lid; blue ink; cruise code overwritten. Intake note: Tomopteris
+BX-0046,12,Black lid; blue ink; cruise code overwritten; Marks on lid: red check
