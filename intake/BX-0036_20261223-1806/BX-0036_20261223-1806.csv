@@ -1,0 +1,13 @@
+accession_id,box_id,cabinet,shelf,stack,box_front,position,position_empty,status,fluid_level,photo_files,entered_by,entered_date,notes
+ACC-2026-12,BX-0036,2,1,2,long_side,1,FALSE,in_storage,ok,BX-0036_20261223-1806_P01_top.jpg;BX-0036_20261223-1806_P01_side.jpg,MCS,2026-12-23,
+ACC-2026-12,BX-0036,2,1,2,long_side,2,FALSE,in_storage,ok,BX-0036_20261223-1806_P02_top.jpg;BX-0036_20261223-1806_P02_side.jpg,MCS,2026-12-23,
+ACC-2026-12,BX-0036,2,1,2,long_side,3,FALSE,in_storage,ok,BX-0036_20261223-1806_P03_top.jpg;BX-0036_20261223-1806_P03_side.jpg,MCS,2026-12-23,
+ACC-2026-12,BX-0036,2,1,2,long_side,4,FALSE,in_storage,ok,BX-0036_20261223-1806_P04_top.jpg;BX-0036_20261223-1806_P04_side.jpg;BX-0036_20261223-1806_P04_extra1.jpg,MCS,2026-12-23,
+ACC-2026-12,BX-0036,2,1,2,long_side,5,FALSE,in_storage,ok,BX-0036_20261223-1806_P05_top.jpg;BX-0036_20261223-1806_P05_side.jpg;BX-0036_20261223-1806_P05_extra1.jpg,MCS,2026-12-23,
+ACC-2026-12,BX-0036,2,1,2,long_side,6,FALSE,in_storage,ok,BX-0036_20261223-1806_P06_top.jpg;BX-0036_20261223-1806_P06_side.jpg,MCS,2026-12-23,Jar chipped but in tact
+ACC-2026-12,BX-0036,2,1,2,long_side,7,FALSE,in_storage,dry,BX-0036_20261223-1806_P07_top.jpg;BX-0036_20261223-1806_P07_side.jpg,MCS,2026-12-23,
+ACC-2026-12,BX-0036,2,1,2,long_side,8,FALSE,in_storage,ok,BX-0036_20261223-1806_P08_top.jpg;BX-0036_20261223-1806_P08_side.jpg;BX-0036_20261223-1806_P08_extra1.jpg,MCS,2026-12-23,
+ACC-2026-12,BX-0036,2,1,2,long_side,9,TRUE,,,,MCS,2026-12-23,
+ACC-2026-12,BX-0036,2,1,2,long_side,10,TRUE,,,,MCS,2026-12-23,
+ACC-2026-12,BX-0036,2,1,2,long_side,11,TRUE,,,,MCS,2026-12-23,
+ACC-2026-12,BX-0036,2,1,2,long_side,12,TRUE,,,,MCS,2026-12-23,
