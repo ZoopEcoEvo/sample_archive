@@ -8,8 +8,8 @@ BX-0003,10,"Cruise code ends HF, not WB; meaning unknown"
 BX-0004,12,"4% Formalin struck out and ""ETOH"" written; matches intake note ""Ethanol preserved""; Preservative: ethanol (strength not on label)"
 BX-0005,5,"4% Formalin struck out and ""ETOH"" written; net printed as ring net (dual not noted); Preservative: ethanol (strength not on label)"
 BX-0005,7,"4% Formalin struck out and ""ETOH"" written. Same cruise and cast 2A as position 6 (formalin): possibly the two halves of one split, preserved differently; Preservative: ethanol (strength not on label)"
-BX-0006,9,Station digit overwritten to 7; an earlier split value struck out and 1/4 written. Label has no Split line; Preservative not printed on this older label
-BX-0006,10,Station digit overwritten to 7; an earlier split value struck out and 1/4 written. Label has no Split line; Preservative not printed on this older label; Marks on lid: red check
+BX-0006,9,"Station digit overwritten to 7; an earlier split value struck out and 1/4 written. Label has no Split line; Preservative not printed on this older label; recorded as 4% formalin, as reviewers have done"
+BX-0006,10,"Station digit overwritten to 7; an earlier split value struck out and 1/4 written. Label has no Split line; Preservative not printed on this older label; recorded as 4% formalin, as reviewers have done; Marks on lid: red check"
 BX-0007,10,"Written on lid below label: ""22 Cfin"" (rest partly hidden); Marks on lid: red check"
 BX-0007,11,Split left blank; Marks on lid: red check
 BX-0008,5,"Project/cruise written as ""WBTS/COOA - GC""; meaning of COOA unknown; Marks on lid: red check"
@@ -98,7 +98,7 @@ BX-0032,1,"Label misprinted (""dual-dual-ring net 200 / µm 4% Formalin""); Mark
 BX-0032,7,"Black lid; label misprinted (""dual-dual-ring net 200 / µm 4% Formalin""); Marks on lid: red check; misprinted label"
 BX-0033,1,"Only a green tape label: ""GC102904WB / WB3·A"". Date taken from the cruise code (29 Oct 2004); ""A"" read as the net or replicate. No net, mesh, split or preservative on the lid"
 BX-0033,2,"Only a scrap of paper on the lid: ""12/6/04 / WB3 B"". ""B"" read as the net or replicate. No cruise, net, mesh, split or preservative"
-BX-0033,6,"65 cm bongo; older label with Cast and Net lines; ""500"" written in blue beside the printed 333 µm and possibly struck out: check the mesh; Preservative not printed on this older label"
+BX-0033,6,"65 cm bongo; older label with Cast and Net lines; ""500"" written in blue beside the printed 333 µm and possibly struck out: check the mesh; Preservative not printed on this older label; recorded as 4% formalin, as reviewers have done"
 BX-0034,9,Cruise ID: end of the code cut off in the photo; completed from the date and positions 6-8; Marks on lid: red check
 BX-0035,1,"Earlier station text struck out, T1-6 written. Cruise code ends IH; project unknown; Project not one of the five listed (cruise suffix / station T1-6)"
 BX-0035,2,Cruise code ends IH; project unknown; Project not one of the five listed (cruise suffix / station T1-6)
@@ -122,6 +122,7 @@ BX-0043,1,Black lid; blue ink; cruise code heavily overwritten (reads roughly P.
 BX-0043,2,Black lid; blue ink; cruise code heavily overwritten; Marks on lid: blue mark; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
 BX-0043,3,Black lid; blue ink; cruise code heavily overwritten; Marks on lid: blue mark; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
 BX-0043,4,Black lid; blue ink; cruise code heavily overwritten; Marks on lid: red check; blue mark; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0044,3,Cruise ID: one digit overwritten; 11 April 2007 from the date and position 4
 BX-0044,11,"Clear lid; blue ink; cruise code overwritten (ends ""BAY""?); split left blank"
 BX-0044,12,"Blue ink; cruise code overwritten (ends ""BAY""?)"
 BX-0046,1,"Blue ink; cruise code overwritten (ends ""BAY""?); split left blank"
@@ -132,3 +133,47 @@ BX-0046,9,"Black lid; blue ink; cruise code overwritten (ends ""BAY""?); Marks o
 BX-0046,10,"Black lid; blue ink; cruise code overwritten (ends ""BAY""?)"
 BX-0046,11,Black lid; blue ink; cruise code overwritten. Intake note: Tomopteris
 BX-0046,12,Black lid; blue ink; cruise code overwritten; Marks on lid: red check
+BX-0047,5,Split left blank. Intake: fluid dry; Marks on lid: red check
+BX-0047,6,Split left blank; Marks on lid: red check
+BX-0047,7,Split left blank
+BX-0048,5,"Blue ink. Date written 1/26/07 but cruise code says 01 24 07 (position 6, cast 2, says 1/24/07): date needs checking; Marks on lid: red check"
+BX-0048,7,Split left blank; Marks on lid: red check
+BX-0048,8,Split left blank
+BX-0052,2,"Cape Hatteras cruise CH0712; ""dual"" struck out on the printed ""dual-ring net"", so ring net used; Marks on lid: pink mark on split"
+BX-0052,3,"Cape Hatteras cruise CH0712; ""dual"" struck out on the printed ""dual-ring net"", so ring net used; Marks on lid: pink mark on split"
+BX-0052,4,"Cape Hatteras cruise CH0712; ""dual-ring"" struck out, leaving ""net""; ring net assumed; Marks on lid: pink mark on split"
+BX-0052,5,"Cape Hatteras cruise CH0712; ""dual"" struck out on the printed ""dual-ring net"", so ring net used; Marks on lid: blue check; pink mark on split"
+BX-0052,10,"Cape Hatteras cruise CH0712; faint ink; ""dual"" struck out, so ring net used; day overwritten (2 or 1?); label cracked; Date: day overwritten; 1 Oct 2012 used, as on its cast-2 pair (position 11)"
+BX-0052,11,"Cape Hatteras cruise CH0712; faint ink; ""dual"" struck out, so ring net used; Marks on lid: blue check"
+BX-0053,1,"Top line and most of the station not in the photo; pairs with position 2 (GC050806WB, WB-4); Cruise ID: top of the label cut off in the photo; taken from its pair (position 2); Marks on lid: red check"
+BX-0053,3,Split left blank; Marks on lid: red check
+BX-0053,4,Split left blank. Intake: fluid low; Marks on lid: pink check
+BX-0053,5,Split left blank
+BX-0053,7,Split left blank; Marks on lid: red check
+BX-0054,1,Split left blank
+BX-0054,2,Split left blank; Marks on lid: green dot
+BX-0054,4,Split left blank
+BX-0054,8,Cast digit overwritten (reads 2); Marks on lid: red check; blue dot
+BX-0054,11,Date corrected on the label from 2/29/07 to 3/01; the same correction as BX-0025 positions 8-9. 1 March 2007 used; Marks on lid: red check; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0055,3,"Printed label; printed station DMC-2 struck out and WB-5 handwritten (compare BX-0002 position 4: DMC-1 struck out, WB-7); Marks on lid: red check"
+BX-0057,4,Split left blank
+BX-0057,5,White lid; split left blank; Marks on lid: red check
+BX-0057,7,Date corrected on the label from 2/29/07 to 3/01; 1 March 2007 used; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0057,8,Date corrected on the label from 2/29/07 to 3/01; 1 March 2007 used; Marks on lid: red check; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0057,10,"Station digit overwritten to 4; cast overwritten, reads 1; Marks on lid: red check"
+BX-0058,3,"Blue ink; cruise code overwritten (reads P..072808G, as on position 4); Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten"
+BX-0058,6,Split left blank
+BX-0058,9,Split left blank
+BX-0059,3,Cruise code overwritten; date 6-27-08 in a different hand; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0059,4,Blue ink; cruise code overwritten; split left blank; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0059,5,Blue ink; cruise code overwritten; split left blank; Marks on lid: red check; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0060,5,Blue ink; cruise code heavily overwritten; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0060,6,Blue ink; cruise code heavily overwritten; Marks on lid: red check; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0060,7,"Blue ink; cruise code overwritten, ends ""BAY""; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten"
+BX-0060,8,"Blue ink; cruise code overwritten, ends ""BAY""; Marks on lid: red check; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten"
+BX-0060,9,"Blue ink; cruise code overwritten, ends ""BAY""; Marks on lid: red check; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten"
+BX-0060,10,"Blue ink; cruise code overwritten, ends ""BAY""; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten"
+BX-0060,11,Blue ink; cruise code overwritten; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0060,12,Blue ink; cruise code overwritten; Marks on lid: red check; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0061,5,Marks on lid: red check; Cruise ID read from the inner label of this jar or its cast-pair; the lid code is overwritten
+BX-0061,7,Split left blank; Marks on lid: red check

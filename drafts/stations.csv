@@ -1,8 +1,26 @@
 station,project,aliases_seen_on_labels,lat,lon,depth_m,notes,boxes
+115,CHC,115,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0049
+116,CHC,116,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0049
+202,CHC,202,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0049
+203,CHC,203,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0052
+204,CHC,204,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0052
+205,CHC,205,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0049 BX-0052
+206,CHC,206,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0049
+207,CHC,207,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0049
+208,CHC,208,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0052
+301,CHC,301,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0052
+302,CHC,302,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0051
+303,CHC,303,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0051
+304,CHC,304,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0051
+305,CHC,305,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0052
+306,CHC,306,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0051
+307,CHC,307,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0049
+311,CHC,311,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0051
+305A,CHC,305 A,,,,Cape Hatteras cruise CH0712 station (Sept-Oct 2012),BX-0051
 CT-1,CT,CT-1; CT1,,,,,BX-0017 BX-0018 BX-0019 BX-0020 BX-0021 BX-0022 BX-0023 BX-0024 BX-0034 BX-0035
 CT-3,CT,CT-3; CT3,,,,,BX-0016 BX-0017 BX-0018 BX-0019 BX-0020 BX-0021 BX-0022 BX-0023 BX-0024 BX-0034 BX-0035
-GA,GA,GA,,,,,BX-0037 BX-0041 BX-0042 BX-0043 BX-0045 BX-0046
-GSB,GSB,GSB,,,,,BX-0036 BX-0037 BX-0038 BX-0039 BX-0040 BX-0043 BX-0044
+GA,GA,GA,,,,,BX-0037 BX-0041 BX-0042 BX-0043 BX-0045 BX-0046 BX-0047 BX-0048 BX-0050 BX-0062
+GSB,GSB,GSB,,,,,BX-0036 BX-0037 BX-0038 BX-0039 BX-0040 BX-0043 BX-0044 BX-0056 BX-0058 BX-0059 BX-0060
 NT-3,NA,NT-3,,,,Project unknown: cruise codes end IH (T1/T2/T3 stations) or NT,BX-0023
 NT-4,NA,NT-4,,,,Project unknown: cruise codes end IH (T1/T2/T3 stations) or NT,BX-0023
 NT-5,NA,NT-5,,,,Project unknown: cruise codes end IH (T1/T2/T3 stations) or NT,BX-0023
@@ -19,8 +37,8 @@ T3-7,NA,T3-7,,,,Project unknown: cruise codes end IH (T1/T2/T3 stations) or NT,B
 T3-8,NA,T3-8,,,,Project unknown: cruise codes end IH (T1/T2/T3 stations) or NT,BX-0021
 WB-2,WBTS,WB 2; WB-2; WB2,,,,,BX-0014 BX-0016 BX-0022 BX-0023 BX-0025 BX-0026 BX-0029 BX-0030 BX-0035
 WB-3,WBTS,WB-3; WB3; WB·3,,,,,BX-0015 BX-0016 BX-0031 BX-0033
-WB-4,WBTS,WB 4; WB-4; WB4; wb 4,,,,,BX-0001 BX-0010 BX-0016 BX-0027 BX-0028
-WB-5,WBTS,WB-5; WB·5,,,,,BX-0011 BX-0012 BX-0013 BX-0016
+WB-4,WBTS,WB 4; WB-4; WB4; wb 4,,,,,BX-0001 BX-0010 BX-0016 BX-0027 BX-0028 BX-0053 BX-0055 BX-0057 BX-0061
+WB-5,WBTS,WB-5; WB·5,,,,,BX-0011 BX-0012 BX-0013 BX-0016 BX-0055
 WB-6,WBTS,WB-6; WB6,,,,,BX-0015
-WB-7,WBTS,WB-7; WB7,,,,,BX-0001 BX-0002 BX-0003 BX-0004 BX-0005 BX-0006 BX-0007 BX-0008 BX-0009 BX-0010 BX-0032
+WB-7,WBTS,WB-7; WB7,,,,,BX-0001 BX-0002 BX-0003 BX-0004 BX-0005 BX-0006 BX-0007 BX-0008 BX-0009 BX-0010 BX-0032 BX-0054
 DMC-1,NA,DMC-1,,,,Only seen printed and struck out (BX-0002 position 4),BX-0002
