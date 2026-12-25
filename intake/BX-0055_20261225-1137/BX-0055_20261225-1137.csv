@@ -1,0 +1,13 @@
+accession_id,box_id,cabinet,shelf,stack,box_front,position,position_empty,status,fluid_level,photo_files,entered_by,entered_date,notes
+ACC-2026-12,BX-0055,2,4,2,long_side,1,FALSE,in_storage,ok,BX-0055_20261225-1137_P01_top.jpg;BX-0055_20261225-1137_P01_side.jpg,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,2,FALSE,in_storage,ok,BX-0055_20261225-1137_P02_top.jpg;BX-0055_20261225-1137_P02_side.jpg,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,3,FALSE,in_storage,ok,BX-0055_20261225-1137_P03_top.jpg;BX-0055_20261225-1137_P03_side.jpg,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,4,TRUE,,,,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,5,TRUE,,,,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,6,TRUE,,,,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,7,TRUE,,,,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,8,TRUE,,,,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,9,TRUE,,,,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,10,TRUE,,,,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,11,TRUE,,,,MCS,2026-12-25,
+ACC-2026-12,BX-0055,2,4,2,long_side,12,TRUE,,,,MCS,2026-12-25,
